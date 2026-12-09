@@ -48,3 +48,20 @@ Note:This is a sample dataset, not actual IBM employee records.
 Limitations
 The analysis identifies associations and patterns in the sample dataset. It does not establish that any particular factor causes employee attrition.
 
+
+## Dashboard Preview
+
+### 1. HR Overview
+![HR Overview - Part 1](06_Screenshots Project/HR_Overview_Screenshot1.png)
+
+![HR Overview - Part 2](06_Screenshots Project/HR_Overview_Screenshot2.png)
+
+### 2. Attrition Drivers
+![Attrition Drivers - Part 1](06_Screenshots Project/Attrition screenshot1.png)
+
+![Attrition Drivers - Part 2](06_Screenshots Project/Attrition screenshot2.png)
+
+### 3. Tenure & Career Analysis
+![Tenure and Career - Part 1](06_Screenshots Project/Tenure screenshot1.png)
+
+![Tenure and Career - Part 2](06_Screenshots Project/Tenure screenshot2.png)  
